@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 96" width="980" height="192" role="img" aria-label="EscritaCientífica">
+  <title>EscritaCientífica</title>
+  <g transform="translate(8, 12)"><rect x="4" y="6" width="64" height="60" rx="10" fill="#4C1D95"/><path d="M20 52 L48 20 L54 26 L26 58 L16 60 Z" fill="#FDE68A"/><path d="M44 24 L50 30" stroke="#4C1D95" stroke-width="3"/><line x1="16" y1="22" x2="34" y2="22" stroke="#C4B5FD" stroke-width="3.5" stroke-linecap="round"/><line x1="16" y1="31" x2="29" y2="31" stroke="#C4B5FD" stroke-width="3.5" stroke-linecap="round"/></g>
+  <text x="98" y="58" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1.0">
+    <tspan fill="#4C1D95">Escrita</tspan><tspan fill="#D97706">Científica</tspan>
+  </text>
+  <text x="100" y="80" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2" fill="#5A6B7C">CLAREZA, CONCISÃO E RIGOR NA REDAÇÃO ACADÊMICA</text>
+</svg>
